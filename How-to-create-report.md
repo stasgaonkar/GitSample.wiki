@@ -1,0 +1,1 @@
+A report can be created just like that. Refer to this page for that purpose. Example ussage in this report.
